@@ -1,0 +1,25 @@
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  margin-left: 260px; /* Width of sidebar */
+  padding: 2rem;
+  transition: margin var(--transition-fast);
+}
+
+.content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fadeIn 0.4s var(--transition-smooth) forwards;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    padding: 1rem;
+    padding-bottom: 90px; /* Space for bottom nav */
+  }
+}

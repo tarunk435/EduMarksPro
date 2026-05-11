@@ -1,0 +1,28 @@
+.sgpa-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.sgpa-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .sgpa-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sgpa-table-section,
+.sgpa-summary-section {
+  padding: 1.5rem;
+}
+
+.computed-cell {
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: center;
+}
